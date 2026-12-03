@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "1.0.0"
 
 package:
   name: copernicusmarine-delivery
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/copernicusmarine-delivery/copernicusmarine_delivery-${{ version }}.tar.gz
-  sha256: 598cbf698a5b65212a31efb875343cd2c8d3350251817c9272ffb7ddea27c588
+  sha256: 49330319267890c50bd58ac3da3013e60fec7c8eb88afe2acc447657bb395b4f
 
 build:
   number: 0
